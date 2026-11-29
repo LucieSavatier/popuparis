@@ -1,13 +1,4 @@
-/* =========================================================
-   POLICES
-========================================================= */
-
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Pinyon+Script&display=swap');
-
-
-/* =========================================================
-   RESET
-========================================================= */
 
 * {
     box-sizing: border-box;
@@ -111,202 +102,104 @@ a {
 .menu nav a:hover {
     opacity: 0.7;
 }
-
-
-/* =========================================================
-   HERO
-========================================================= */
-
 .hero-page {
     position: relative;
-
     width: 100%;
     height: 365px;
-
     overflow: hidden;
-
     background-color: #211812;
 }
 
 
-/* IMAGE DU HERO */
-
 .hero-page > img {
     position: absolute;
-
     top: 0;
     left: 0;
-
     width: 100%;
     height: 100%;
-
     object-fit: cover;
-
     object-position: center;
 }
 
-
-/* VOILE SUR L'IMAGE */
-
 .hero-page::after {
     content: "";
-
     position: absolute;
-
     inset: 0;
-
     background: rgba(40, 20, 10, 0.15);
-
     z-index: 1;
-
     pointer-events: none;
 }
 
-
-/* =========================================================
-   TEXTE DU HERO
-========================================================= */
-
 .hero-page .overlay {
     position: absolute;
-
     top: 50%;
     left: 50%;
-
     transform: translate(-50%, -50%);
-
     width: 100%;
-
     text-align: center;
-
     z-index: 2;
-
     color: white;
 }
-
-
-/* TITRE */
 
 .hero-page .overlay h1 {
     margin: 0 0 12px;
-
     font-family: "Pinyon Script", cursive;
-
     font-size: clamp(65px, 9vw, 105px);
-
     font-weight: 400;
-
     line-height: 0.95;
-
     color: white;
 }
 
-
-/* SOUS-TITRE */
 
 .hero-page .overlay p {
     margin: 0;
-
     font-family: "Montserrat", Arial, sans-serif;
-
     font-size: 14px;
-
     font-weight: 700;
-
     letter-spacing: 2px;
-
     color: white;
 }
 
-
-/* =========================================================
-   CONTENU PRINCIPAL
-========================================================= */
-
 .detail {
     width: 100%;
-
     max-width: 1250px;
-
     margin: 0 auto;
-
     padding: 38px 40px 55px;
-
     color: #67442f;
 }
-
-
-/* =========================================================
-   TITRES
-========================================================= */
-
 .detail h2 {
     margin: 0 0 17px;
-
     font-family: Georgia, "Times New Roman", serif;
-
     font-size: 27px;
-
     line-height: 1.2;
-
     font-weight: 400;
-
     color: #67442f;
 }
-
-
-/* =========================================================
-   TEXTES
-========================================================= */
 
 .detail p {
     margin: 0 0 10px;
-
     font-family: "Montserrat", Arial, sans-serif;
-
     font-size: 15px;
-
     line-height: 1.55;
-
     color: #67442f;
 }
-
-
-/* TEXTE EN GRAS */
 
 .detail strong {
     font-weight: 700;
 }
 
-
-/* =========================================================
-   BLOC INFOS
-========================================================= */
-
 .detail__infos {
     display: flex;
-
     justify-content: space-between;
-
     align-items: center;
-
     gap: 40px;
-
     margin-bottom: 27px;
 }
-
-
-/* PARTIE TEXTE DES INFOS */
 
 .detail__infos > div {
     flex: 1;
 }
 
-
-/* =========================================================
-   BOUTON SITE OFFICIEL
-========================================================= */
-/* ===== BOUTON OFFICIEL (animé) ===== */
 .bouton-officiel {
   position: relative;
   display: inline-block;
@@ -420,43 +313,23 @@ a {
   100% { transform: rotate(0); }
 }
 
-/* =========================================================
-   DESCRIPTION
-========================================================= */
-
 .detail__description {
     margin-bottom: 27px;
 }
-
-
-/* PHRASE D'ACCROCHE */
-
 .detail__citation {
     margin-bottom: 10px !important;
-
     font-weight: 700 !important;
-
     text-align: left !important;
 }
 
-
-/* DESCRIPTION PRINCIPALE */
-
 .detail__description > p:last-child {
     text-align: justify;
-
     text-justify: inter-word;
 }
-
-
-/* =========================================================
-   ACCÈS
-========================================================= */
 
 .detail__acces {
     margin-bottom: 27px;
 }
-
 .detail__acces iframe {
     display: block;
     width: 100%;
@@ -464,190 +337,164 @@ a {
     border: none;
 }
 
-/* =========================================================
-   CONTACT
-========================================================= */
 
 .detail__contact {
     margin-bottom: 20px;
 }
-
 .detail__contact a {
     color: #67442f;
-
     text-decoration: none;
-
     font-family: "Montserrat", Arial, sans-serif;
-
     font-size: 15px;
-
     font-weight: 700;
 }
 
 
-/* ===== FOOTER ===== */
 .footer {
-  width: 100%;
-  min-height: 439px;
-  background-color: #f7f3f0;
-  color: #67442f;
-  font-family: Arial, Helvetica, sans-serif;
-  box-sizing: border-box;
-  padding: 60px 9% 28px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
+    width: 100%;
+    min-height: 439px;
+    background-color: #f7f3f0;
+    color: #67442f;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+    padding: 60px 9% 28px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
 
+
 .footer-main {
-  width: 100%;
-  max-width: 1050px;
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: 1.1fr 1.35fr 1fr;
-  column-gap: 70px;
-  align-items: start;
+    width: 100%;
+    max-width: 1050px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.1fr 1.35fr 1fr;
+    column-gap: 70px;
+    align-items: start;
 }
 
 .footer-logo {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  color: #67442f;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    color: #67442f;
+}
+.logo-symbol {
+    width: 150px;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.logo-symbol img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
 }
 
 .footer-column h3 {
-  margin: 0 0 9px 0;
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 17px;
-  font-weight: 700;
-  letter-spacing: 0.1px;
+    margin: 0 0 9px 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 0.1px;
 }
-
 .footer-links {
-  display: flex;
-  flex-direction: column;
+    display: flex;
+    flex-direction: column;
 }
-
 .footer-links a {
-  color: #67442f;
-  text-decoration: none;
-  font-size: 16px;
-  line-height: 1.55;
-  transition: opacity 0.2s ease;
+    color: #67442f;
+    text-decoration: none;
+    font-size: 16px;
+    line-height: 1.55;
+    transition: opacity 0.2s ease;
 }
-
 .footer-links a:hover,
 .footer-links a:focus {
-  color: #67442f;
-  text-decoration: none;
-  opacity: 0.55;
+    color: #67442f;
+    text-decoration: none;
+    opacity: 0.55;
 }
 
 .footer-social {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
 }
 
 .social-icons {
-  display: flex;
-  align-items: center;
-  gap: 30px;
-  margin-top: 18px;
-  margin-left: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 30px;
+    margin-top: 18px;
+    margin-bottom: 27px;
 }
 
 .social-icons a {
-  width: 37px;
-  height: 37px;
-  border: 1.5px solid #67442f;
-  border-radius: 50%;
-  display: block;
-  text-decoration: none;
-  transition: background-color 0.2s ease;
+    width: 40px;
+    height: 40px;
+    border: 1.5px solid #67442f;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
 }
 
 .social-icons a:hover {
-  background-color: rgba(103, 68, 47, 0.08);
-  text-decoration: none;
+    background-color: rgba(103, 68, 47, 0.08);
+}
+
+.social-icons img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+    display: block;
 }
 
 .social-text {
-  margin: 5px 0 27px 9px;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 14px;
-  font-style: italic;
-  color: #67442f;
+    margin: 5px 0 27px 9px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 14px;
+    font-style: italic;
+    color: #67442f;
 }
-
 .identify-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 268px;
-  height: 48px;
-  padding: 0 20px;
-  border: 1px solid #67442f;
-  border-radius: 30px;
-  color: #67442f;
-  text-decoration: none;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 14px;
-  font-style: italic;
-  box-sizing: border-box;
-  transition: background-color 0.2s ease, color 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 268px;
+    height: 48px;
+    padding: 0 20px;
+    border: 1px solid #67442f;
+    border-radius: 30px;
+    color: #67442f;
+    text-decoration: none;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 14px;
+    font-style: italic;
+    box-sizing: border-box;
+    transition: background-color 0.2s ease, color 0.2s ease;
 }
-
 .identify-button:hover,
 .identify-button:focus {
-  background-color: #67442f;
-  color: #f7f3f0;
-  text-decoration: none;
+    background-color: #67442f;
+    color: #f7f3f0;
+    text-decoration: none;
 }
-
 .footer-bottom {
-  width: 100%;
-  text-align: center;
-  color: #67442f;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 16px;
-  margin-top: 30px;
+    width: 100%;
+    text-align: center;
+    color: #67442f;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 16px;
+    margin-top: 30px;
 }
 
-@media (max-width: 900px) {
-  .footer {
-    padding: 50px 6% 25px;
-  }
-  .footer-main {
-    grid-template-columns: 1fr 1fr;
-    row-gap: 50px;
-  }
-  .footer-logo {
-    grid-column: 1 / -1;
-  }
-}
 
-@media (max-width: 600px) {
-  .footer {
-    min-height: auto;
-    padding: 45px 30px 25px;
-  }
-  .footer-main {
-    display: flex;
-    flex-direction: column;
-    gap: 45px;
-  }
-  .footer-logo {
-    align-items: center;
-    width: 100%;
-  }
-  .footer-links,
-  .footer-social {
-    width: 100%;
-  }
-  .footer-bottom {
-    margin-top: 45px;
-    font-size: 14px;
-  }
-}
