@@ -275,140 +275,165 @@ body {
 
 /* ===== FOOTER ===== */
 .footer {
-  width: 100%;
-  min-height: 439px;
-  background-color: #f7f3f0;
-  color: #67442f;
-  font-family: Arial, Helvetica, sans-serif;
-  box-sizing: border-box;
-  padding: 60px 9% 28px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-
-.footer-main {
-  width: 100%;
-  max-width: 1050px;
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: 1.1fr 1.35fr 1fr;
-  column-gap: 70px;
-  align-items: start;
-}
-
-.footer-logo img {
-  width: 150px;
-  height: 150px;
-  object-fit: contain;
-  display: block;
-}
-
-.footer-column h3 {
-  margin: 0 0 9px 0;
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 17px;
-  font-weight: 700;
-  letter-spacing: 0.1px;
-}
-
-.footer-links {
-  display: flex;
-  flex-direction: column;
-}
-
-.footer-links a {
-  color: #67442f;
-  text-decoration: none;
-  font-size: 16px;
-  line-height: 1.55;
-  transition: opacity 0.2s ease;
-}
-
-.footer-links a:hover,
-.footer-links a:focus {
-  color: #67442f;
-  text-decoration: none;
-  opacity: 0.55;
-}
-
-.footer-social {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-}
-
-
-.identify-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 268px;
-  height: 48px;
-  padding: 0 20px;
-  border: 1px solid #67442f;
-  border-radius: 30px;
-  color: #67442f;
-  text-decoration: none;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 14px;
-  font-style: italic;
-  box-sizing: border-box;
-  transition: background-color 0.2s ease, color 0.2s ease;
-}
-
-.identify-button:hover,
-.identify-button:focus {
-  background-color: #67442f;
-  color: #f7f3f0;
-  text-decoration: none;
-}
-
-.footer-bottom {
-  width: 100%;
-  text-align: center;
-  color: #67442f;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 16px;
-  margin-top: 30px;
-}
-
-@media (max-width: 900px) {
-  .footer {
-    padding: 50px 6% 25px;
-  }
-  .footer-main {
-    grid-template-columns: 1fr 1fr;
-    row-gap: 50px;
-  }
-  .footer-logo {
-    grid-column: 1 / -1;
-  }
-}
-
-@media (max-width: 600px) {
-  .footer {
-    min-height: auto;
-    padding: 45px 30px 25px;
-  }
-  .footer-main {
+    width: 100%;
+    min-height: 439px;
+    background-color: #f7f3f0;
+    color: #67442f;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+    padding: 60px 9% 28px;
     display: flex;
     flex-direction: column;
-    gap: 45px;
-  }
-  .footer-logo {
-    align-items: center;
-    width: 100%;
-  }
-  .footer-links,
-  .footer-social {
-    width: 100%;
-  }
-  .footer-bottom {
-    margin-top: 45px;
-    font-size: 14px;
-  }
+    justify-content: space-between;
 }
+
+/* Organisation des trois colonnes */
+.footer-main {
+    width: 100%;
+    max-width: 1050px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.1fr 1.35fr 1fr;
+    column-gap: 70px;
+    align-items: start;
+}
+
+/* ===== LOGO POPUPARIS ===== */
+
+.footer-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    color: #67442f;
+}
+.logo-symbol {
+    width: 150px;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.logo-symbol img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+/* ===== AIDE ET INFORMATION ===== */
+.footer-column h3 {
+    margin: 0 0 9px 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 0.1px;
+}
+.footer-links {
+    display: flex;
+    flex-direction: column;
+}
+.footer-links a {
+    color: #67442f;
+    text-decoration: none;
+    font-size: 16px;
+    line-height: 1.55;
+    transition: opacity 0.2s ease;
+}
+.footer-links a:hover,
+.footer-links a:focus {
+    color: #67442f;
+    text-decoration: none;
+    opacity: 0.55;
+}
+
+/* ===== RÉSEAUX SOCIAUX ===== */
+.footer-social {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* Alignement horizontal des logos */
+.social-icons {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 30px;
+    margin-top: 18px;
+    margin-bottom: 27px;
+}
+
+/* Cercle autour de chaque logo */
+.social-icons a {
+    width: 40px;
+    height: 40px;
+    border: 1.5px solid #67442f;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.social-icons a:hover {
+    background-color: rgba(103, 68, 47, 0.08);
+}
+
+/* Taille des images des réseaux */
+.social-icons img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+    display: block;
+}
+
+/* Texte sous les réseaux */
+.social-text {
+    margin: 5px 0 27px 9px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 14px;
+    font-style: italic;
+    color: #67442f;
+}
+
+/* ===== BOUTON IDENTIFICATION ===== */
+.identify-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 268px;
+    height: 48px;
+    padding: 0 20px;
+    border: 1px solid #67442f;
+    border-radius: 30px;
+    color: #67442f;
+    text-decoration: none;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 14px;
+    font-style: italic;
+    box-sizing: border-box;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+.identify-button:hover,
+.identify-button:focus {
+    background-color: #67442f;
+    color: #f7f3f0;
+    text-decoration: none;
+}
+/* ===== BAS DU FOOTER ===== */
+.footer-bottom {
+    width: 100%;
+    text-align: center;
+    color: #67442f;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 16px;
+    margin-top: 30px;
+}
+
+
+
 
 
 
