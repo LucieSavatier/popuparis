@@ -297,11 +297,11 @@ body {
   align-items: start;
 }
 
-.footer-logo {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  color: #67442f;
+.footer-logo img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  display: block;
 }
 
 .footer-column h3 {
@@ -338,36 +338,6 @@ body {
   align-items: flex-start;
 }
 
-.social-icons {
-  display: flex;
-  align-items: center;
-  gap: 30px;
-  margin-top: 18px;
-  margin-left: 5px;
-}
-
-.social-icons a {
-  width: 37px;
-  height: 37px;
-  border: 1.5px solid #67442f;
-  border-radius: 50%;
-  display: block;
-  text-decoration: none;
-  transition: background-color 0.2s ease;
-}
-
-.social-icons a:hover {
-  background-color: rgba(103, 68, 47, 0.08);
-  text-decoration: none;
-}
-
-.social-text {
-  margin: 5px 0 27px 9px;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 14px;
-  font-style: italic;
-  color: #67442f;
-}
 
 .identify-button {
   display: inline-flex;
