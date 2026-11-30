@@ -76,7 +76,7 @@
   padding: 50px 40px;
   background-color: #f3efeb;
   border: 1px solid #d9cfc7;
-  border-radius: 60px;
+  border-radius: 50px;
   box-sizing: border-box;
   transition: background-color 0.4s ease, color 0.4s ease, transform 0.4s ease;
 }
@@ -94,7 +94,7 @@
 .glossaire__carte p {
   margin: 0;
   font-family: "Montserrat", Arial, sans-serif;
-  font-size: 18px;
+  font-size: 15px;
   line-height: 1.6;
   color: #67442f;
   transition: color 0.4s ease;
