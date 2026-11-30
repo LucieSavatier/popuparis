@@ -1,0 +1,75 @@
+.glossaire-svg-filter {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+/* SECTION */
+.glossaire-section {
+  background: #f3efeb;
+  padding: 80px 7%;
+  color: #67442f;
+}
+
+.glossaire-heading {
+  text-align: center;
+  margin: 0 auto 55px;
+  max-width: 750px;
+}
+
+.glossaire-subtitle {
+  font-family: "Montserrat", sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 4px;
+  color: #67442f;
+}
+
+.glossaire-heading h2 {
+  font-family: "Pinyon Script", cursive;
+  font-size: 65px;
+  font-weight: 400;
+  color: #67442f;
+  margin: 12px 0;
+}
+
+.glossaire-intro {
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  line-height: 1.8;
+  color: #80634f;
+}
+.glossaire__liste {
+  display: flex;
+  flex-direction: column;
+  gap: 45px;
+}
+
+.glossaire__carte {
+  padding: 60px 50px;
+  background-color: #f3efeb;
+  border: 1px solid #d9cfc7;
+  border-radius: 60px;
+  box-sizing: border-box;
+  transition: background-color 0.4s ease, color 0.4s ease, transform 0.4s ease;
+}
+
+.glossaire__carte h2 {
+  margin: 0 0 40px;
+  font-family: "Pinyon Script", cursive;
+  font-size: clamp(42px, 5vw, 64px);
+  font-weight: 400;
+  line-height: 1.1;
+  color: #67442f;
+  transition: color 0.4s ease;
+}
+
+.glossaire__carte p {
+  margin: 0;
+  font-family: "Montserrat", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #67442f;
+  transition: color 0.4s ease;
+}
