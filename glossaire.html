@@ -1,1 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Retrouvez les mentions légales, les informations sur les données personnelles et la licence de réutilisation du site Popuparis.">
+  <meta name="author" content="Alicia, Lucie et Soufiana">
+  <title>Mentions légales – Popuparis</title>
 
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&family=Pinyon+Script&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="complements.css">
+  <link rel="stylesheet" href="mentions-legales.css">
+</head>
+
+<body>
+
+  <!-- BANDEAU SUPÉRIEUR IDENTIQUE À L'INDEX -->
+  <header class="entete">
+    <a href="index.html" class="logo">
+      <img src="Logo Minimaliste Professionnel Marron Beige.png" alt="Popuparis">
+    </a>
+
+    <nav class="navigation" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="mode.html">Mode</a>
+      <a href="beaute.html">Beauté</a>
+      <a href="art.html">Art</a>
+    </nav>
+
+    <details class="menu">
+      <summary aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </summary>
+
+      <nav aria-label="Menu secondaire">
+        <a href="glossaire.html">Glossaire</a>
+        <a href="a-propos.html">Qui sommes-nous ?</a>
+      </nav>
+    </details>
+  </header>
+
+  <main class="glossaire">
+    <article class="mentions-container">
+      <header class="mentions-header">
+        <p class="mentions-surtitle">POPUPARIS · INFORMATIONS</p>
+
+        <h1>Glossaire</h1>
+
+        <p class="mentions-intro">
+         Petit guide des tendances et concepts événementiels
+        </p>
+
+        
+      <section class="mentions-section" id="Pop-up store">
+        <h2>Pop-up store</h2>
+        <p class="mentions-description">
+          Boutique temporaire ouverte pendant une période limitée pour présenter ou vendre des produits.
+        </p>
+      </section>
+        
+ <section class="mentions-section" id="Mode afro-diasporique">
+        <h2>Mode afro-diasporique</h2>
+        <p class="mentions-description">
+          Créations liées aux cultures africaines et aux communautés africaines vivant en dehors du continent africain.
+        </p>
+      </section>
+
+  <!-- FOOTER COMPLET IDENTIQUE À L'INDEX -->
+  <footer class="footer">
+    <div class="footer-main">
+
+      <div class="footer-logo">
+        <div class="logo-symbol">
+          <img src="1.png" alt="Logo de Popuparis" width="150" height="150">
+        </div>
+      </div>
+
+      <div class="footer-column footer-links">
+        <h3>AIDE &amp; INFORMATION</h3>
+        <a href="a-propos.html">Contactez-nous</a>
+        <a href="faq.html">FAQ</a>
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="#" onclick="document.getElementById('newsletter').showModal(); return false;">
+          Formulaire newsletter
+        </a>
+        <a href="sources.html">Sources</a>
+      </div>
+
+      <div class="footer-column footer-social">
+        <h3>RESTEZ CONNECTÉ(E)</h3>
+        <div class="social-icons">
+        <a href="#" aria-label="Instagram">
+          <img src="logo instagram.png" alt="Instagram">
+        </a>
+
+        <a href="#" aria-label="Facebook">
+          <img src="logo facebook.png" alt="Facebook">
+        </a>
+
+        <a href="#" aria-label="YouTube">
+          <img src="logo youtube.png" alt="YouTube">
+        </a>
+      </div>
+
+        <a href="#" class="identify-button">
+          Identifiez-nous sur vos photos !
+        </a>
+
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 Popuparis. Tous droits réservés.
+    </div>
+  </footer>
+
+  <!-- FENÊTRE NEWSLETTER IDENTIQUE À L'INDEX -->
+  <dialog id="newsletter" class="newsletter" aria-labelledby="newsletter-titre">
+
+    <form class="newsletter__form" action="#" method="post">
+
+      <button type="button" class="newsletter__fermer" aria-label="Fermer" onclick="document.getElementById('newsletter').close();">
+        &times;
+      </button>
+
+      <div class="newsletter__texte">
+        <h2 id="newsletter-titre">Restez informé(e)</h2>
+        <p>
+          Inscrivez-vous à notre newsletter et découvrez en premier
+          les nouvelles boutiques éphémères à Paris.
+        </p>
+      </div>
+
+      <div class="newsletter__champs">
+        <label for="newsletter-mail" class="sr-only">Votre adresse e-mail</label>
+        <input type="email" id="newsletter-mail" name="email" placeholder="Votre e-mail…" required>
+        <button type="submit" class="newsletter__bouton">S'inscrire</button>
+      </div>
+
+    </form>
+  </dialog>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+</body>
+</html>
