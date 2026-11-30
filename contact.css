@@ -106,17 +106,3 @@
   font-size: 15px;
   font-weight: 600;
 }
-
-@media (max-width: 650px) {
-  .contact h1 {
-    font-size: 48px;
-  }
-  .contact__form {
-    padding: 28px 20px;
-    border-radius: 30px;
-  }
-}
-.hero-page::after {
-  background: rgba(103, 68, 47, 0.1);
-}
-
