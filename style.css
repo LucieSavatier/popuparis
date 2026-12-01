@@ -900,7 +900,6 @@ details.faq-item[open] .faq-plus {
   color: #f7f3f0;
 }
 
-/* SURVOL */
 details.faq-item:hover {
   transform: translateY(-5px);
   box-shadow:
@@ -908,7 +907,8 @@ details.faq-item:hover {
     -5px -5px 15px rgba(255, 255, 255, 0.75);
 }
 
-/* LIEN CONTACT */
+/* ----- BOUTON CONTACT ----- */
+
 .faq-contact {
   margin: 50px auto 0;
   text-align: center;
@@ -919,28 +919,36 @@ details.faq-item:hover {
   font-size: 16px;
   font-style: italic;
   color: #80634f;
-  margin-bottom: 18px;
+  margin-bottom: 22px;
 }
 
 .faq-contact__link {
   display: inline-block;
-  padding: 12px 30px;
+  padding: 14px 32px;
+
   border: 1px solid #67442f;
   border-radius: 30px;
 
-  color: #67442f;
-  background: transparent;
+  color: #f7f3f0;
+  background: #67442f;
 
-  font-family: Georgia, serif;
+  font-family: "Montserrat", sans-serif;
   font-size: 14px;
-  font-style: italic;
-  text-decoration: none;
+  font-weight: 500;
+  font-style: normal;
+  text-decoration: none !important;
 
   transition: all 0.3s ease;
 }
 
 .faq-contact__link:hover {
-  background: #67442f;
-  color: #f7f3f0;
-  text-decoration: none;
+  background: #f7f3f0;
+  color: #67442f;
+  text-decoration: none !important;
+  box-shadow: 0 0 0 1px #67442f;
+}
+
+.faq-contact__link:focus-visible {
+  outline: 2px solid #67442f;
+  outline-offset: 4px;
 }
