@@ -71,17 +71,13 @@ html {
   margin-top: 40px;
 }
 
-.team-card {
-  width: 280px;
-  height: 280px;
-  background: #f7f3f0;
-  border-radius: 32px;
-  padding: 3px;
-  position: relative;
-  box-sizing: content-box;
-  text-align: left;
-  box-shadow: 0 0 0 1px #67442f, rgba(103, 68, 47, 0.25) 0 70px 30px -50px;
-  transition: all 0.5s ease-in-out;
+.team-card__name {
+  display: block;
+  font-family: "Pinyon Script", cursive;
+  font-size: 1.8rem;
+  line-height: 1;
+  color: #f7f3f0;
+  transition: font-size 0.5s ease 0.2s;
 }
 
 .team-card__pic {
@@ -98,7 +94,7 @@ html {
   transition: all 0.5s ease-in-out 0.2s, z-index 0.5s ease-in-out 0.2s;
 }
 
-.team-card__pic svg,
+.team-card__pic svg { display: none; }
 .team-card__pic img {
   width: 100%;
   height: 100%;
@@ -160,6 +156,10 @@ html {
 
 .team-card:hover .team-card__content {
   padding-top: 72px;
+}
+
+.team-card:hover .team-card__name {
+  font-size: 3.2rem;
 }
 
 .team-card:hover .team-card__pic {
