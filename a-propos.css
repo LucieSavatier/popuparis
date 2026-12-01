@@ -188,6 +188,7 @@ html {
 
 a.contact__bouton {
   display: inline-block;
+   margin-top: 25px;
   padding: 14px 32px;
   background: #67442f;
   color: #f7f3f0;
