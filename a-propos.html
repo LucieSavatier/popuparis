@@ -50,6 +50,7 @@
   </section>
 
   <main>
+      <article>
     <section class="about" id="qui-sommes-nous">
       <h2>Qui sommes-nous ?</h2>
       <p class="about__lead">
@@ -129,30 +130,26 @@
         </article>
       </div>
     </section>
+<section class="contact" id="contact">
+  <h2>Contactez-nous</h2>
 
-    <section class="contact" id="contact">
-      <h2>Contactez-nous</h2>
-      <p class="contact__intro">
-        Une question, une suggestion, un pop-up à nous signaler ?<br>
-        Vous pouvez nous écrire à
-<a href="mailto:contact@popuparis.fr?subject=Question%20sur%20Popuparis&body=Bonjour%20l'%C3%A9quipe%20Popuparis%2C%0A%0AJe%20vous%20%C3%A9cris%20au%20sujet%20de%20...">contact@popuparis.fr</a>
-        ou utiliser le formulaire ci-dessous.
-      </p>
+  <p class="contact__intro">
+    Une question, une suggestion, un pop-up à nous signaler ?
+  </p>
 
-      <form class="contact__form" id="formulaire-contact">
+  <p>
+    Cliquez sur le lien ci-dessous : votre messagerie s'ouvrira et il ne vous reste plus qu'à les compléter et à envoyer.
+  </p>
 
-        <label for="email">Votre adresse e-mail</label>
-        <input type="email" id="email" name="email"
-               placeholder="prenom.nom@exemple.fr">
-
-        <label for="message">Votre message</label>
-        <textarea id="message" name="message" rows="10"
-                  placeholder="Bonjour, je souhaiterais avoir plus d'informations concernant..."></textarea>
-
-        <button type="submit" class="contact__bouton">Envoyer</button>
-        <p class="contact__retour" id="retour" hidden></p>
-      </form>
-    </section>
+  <p>
+    <a class="contact__bouton"
+       href="mailto:contact.popuparis@yopmail.com?subject=Question%20sur%20Popuparis&body=Bonjour%20l'%C3%A9quipe%20Popuparis%2C%0A%0AJe%20vous%20%C3%A9cris%20au%20sujet%20de%20...">
+      popuparis@yopmail.com
+    </a>
+  </p>
+</section>
+      
+      </article>
   </main>
 
   <footer class="footer">
@@ -195,17 +192,5 @@
 
     <div class="footer-bottom">© 2026 Popuparis. Tous droits réservés.</div>
   </footer>
-
-  <script>
-    var form = document.getElementById("formulaire-contact");
-    var retour = document.getElementById("retour");
-
-    form.addEventListener("submit", function (e) {
-      e.preventDefault();
-      retour.hidden = false;
-      retour.textContent = "Merci ! Votre message a bien été envoyé.";
-      form.reset();
-    });
-  </script>
 </body>
 </html>
