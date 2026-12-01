@@ -305,7 +305,31 @@
     </div>
 
   </footer>
+ <!-- FENÊTRE NEWSLETTER IDENTIQUE À L'INDEX -->
+  <dialog id="newsletter" class="newsletter" aria-labelledby="newsletter-titre">
 
+    <form class="newsletter__form" action="#" method="post">
+
+      <button type="button" class="newsletter__fermer" aria-label="Fermer" onclick="document.getElementById('newsletter').close();">
+        &times;
+      </button>
+
+      <div class="newsletter__texte">
+        <h2 id="newsletter-titre">Restez informé(e)</h2>
+        <p>
+          Inscrivez-vous à notre newsletter et découvrez en premier
+          les nouvelles boutiques éphémères à Paris.
+        </p>
+      </div>
+
+      <div class="newsletter__champs">
+        <label for="newsletter-mail" class="sr-only">Votre adresse e-mail</label>
+        <input type="email" id="newsletter-mail" name="email" placeholder="Votre e-mail…" required>
+        <button type="submit" class="newsletter__bouton">S'inscrire</button>
+      </div>
+
+    </form>
+  </dialog>
 
 </body>
 
