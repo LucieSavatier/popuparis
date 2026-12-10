@@ -1,8 +1,5 @@
-
-
 .sources { max-width: none; padding: 0 0 20px; }
 
-/* Bandeau d'en-tête marron, comme l'en-tête du site */
 .sources > header {
   background: #67442f; color: #f7f3f0; text-align: center; padding: 70px 20px 55px;
 }
@@ -36,7 +33,6 @@
 .sources input[type=search]:focus { outline: 2px solid #67442f; outline-offset: 3px; }
 #aucun { margin-top: 20px; font-style: italic; }
 
-/* Chaque référence Zotero devient une carte (le !important écrase le style en ligne de Zotero) */
 .sources .csl-bib-body { margin: 0 !important; text-indent: 0 !important; line-height: 1.65 !important; }
 .sources .csl-entry {
   margin: 0 0 16px; padding: 20px 28px; box-sizing: border-box;
@@ -48,3 +44,82 @@
 .sources .csl-entry[hidden] { display: none; }
 .sources .csl-entry a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .sources .csl-entry i { font-family: Georgia, "Times New Roman", serif; font-size: 1.05em; }
+
+/* ACCESSIBILITÉ */
+.lien-evitement {
+  position: absolute;
+  left: -9999px;
+  top: 10px;
+  z-index: 1000;
+  background: #67442f;
+  color: #fff;
+  padding: 12px 18px;
+}
+
+.lien-evitement:focus {
+  left: 10px;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+summary:focus-visible {
+  outline: 3px solid #9a6848;
+  outline-offset: 3px;
+}
+
+.sources .liste-references {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sources .liste-references li {
+  margin-bottom: 18px;
+  padding: 16px 20px;
+  background: #f7f3f0;
+  border-left: 3px solid #67442f;
+  border-radius: 3px;
+}
+
+.sources .csl-entry {
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.sources .Z3988 {
+  display: none;
+}
+
+.glossaire .liste-definitions {
+  margin: 20px 0 35px;
+}
+
+.glossaire .definition {
+  padding: 18px 22px;
+  margin-bottom: 12px;
+  background: #f7f3f0;
+  border-left: 3px solid #67442f;
+  border-radius: 3px;
+}
+
+.glossaire dt {
+  color: #67442f;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.glossaire dd {
+  margin-left: 0;
+  line-height: 1.7;
+}
+
+.sources .tools label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.sources .tools input {
+  max-width: 100%;
+}
