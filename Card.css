@@ -413,32 +413,10 @@ a {
     transition: opacity 0.2s ease;
 }
 .footer-links a:hover,
-.footer-links a:focus {
+.footer-links a:focus-visible {
     color: #67442f;
     text-decoration: none;
     opacity: 0.55;
-}
-.footer-links .footer__contact-link {
-    display: inline-block;
-    margin: 25px 0 12px;
-    padding: 14px 32px;
-    background: #67442f;
-    color: #f7f3f0;
-    border-radius: 30px;
-    text-decoration: none;
-    font-weight: 500;
-    line-height: 1.2;
-    opacity: 1;
-    transition: all 0.3s ease;
-}
-
-.footer-links .footer__contact-link:hover,
-.footer-links .footer__contact-link:focus-visible {
-    background: #f7f3f0;
-    color: #67442f;
-    box-shadow: 0 0 0 1px #67442f;
-    text-decoration: none;
-    opacity: 1;
 }
 .footer .social-icons {
     display: flex;
@@ -504,7 +482,6 @@ a {
     font-size: 16px;
     margin-top: 30px;
 }
-/* ===== FENÊTRE MODALE DE CONTACT ===== */
 
 dialog.contact-modal {
     width: min(92vw, 460px);
