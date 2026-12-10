@@ -336,9 +336,14 @@
         <a href="a-propos.html#contact">Contactez-nous</a>
         <a href="faq.html">FAQ</a>
         <a href="mentions-legales.html">Mentions légales</a>
-        <a href="#" onclick="document.getElementById('newsletter').showModal(); return false;">
-          Formulaire newsletter
-        </a>
+      <a
+    href="mailto:contact.popuparis@yopmail.com?subject=Message%20pour%20Popuparis"
+    class="footer__contact-link"
+    data-open-contact
+    aria-haspopup="dialog"
+    aria-controls="contact-modal">
+    Écrivez-nous
+</a>
         <a href="sources.html">Sources</a>
       </div>
 
@@ -369,33 +374,83 @@
       © 2026 Popuparis. Tous droits réservés.
     </div>
   </footer>
+<!-- Fenêtre modale de contact -->
+<dialog
+    id="contact-modal"
+    class="contact-modal"
+    aria-labelledby="contact-modal-titre"
+    aria-describedby="contact-modal-description"
+>
+    <div class="contact-modal__contenu">
 
-  <!-- FENÊTRE NEWSLETTER IDENTIQUE À L'INDEX -->
-  <dialog id="newsletter" class="newsletter" aria-labelledby="newsletter-titre">
+        <button
+            type="button"
+            class="contact-modal__fermer"
+            data-close-contact
+            aria-label="Fermer la fenêtre de contact"
+            autofocus
+        >
+            <span aria-hidden="true">&times;</span>
+        </button>
 
-    <form class="newsletter__form" action="#" method="post">
+        <div class="contact-modal__texte">
+            <h2 id="contact-modal-titre" class="contact-modal__titre">
+                Écrivez-nous
+            </h2>
 
-      <button type="button" class="newsletter__fermer" aria-label="Fermer" onclick="document.getElementById('newsletter').close();">
-        &times;
-      </button>
+            <p id="contact-modal-description" class="contact-modal__description">
+                Une question, une suggestion ou une demande d'information ?
+                Nous serions ravis de vous lire.
+            </p>
+        </div>
 
-      <div class="newsletter__texte">
-        <h2 id="newsletter-titre">Restez informé(e)</h2>
-        <p>
-          Inscrivez-vous à notre newsletter et découvrez en premier
-          les nouvelles boutiques éphémères à Paris.
-        </p>
-      </div>
+        <a
+            class="contact-modal__bouton"
+            href="mailto:contact.popuparis@yopmail.com?subject=Message%20pour%20Popuparis"
+        >
+            Envoyer un e-mail
+        </a>
 
-      <div class="newsletter__champs">
-        <label for="newsletter-mail" class="sr-only">Votre adresse e-mail</label>
-        <input type="email" id="newsletter-mail" name="email" placeholder="Votre e-mail…" required>
-        <button type="submit" class="newsletter__bouton">S'inscrire</button>
-      </div>
+    </div>
+</dialog>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const contactModal = document.getElementById("contact-modal");
+    const openContact = document.querySelectorAll("[data-open-contact]");
+    const closeContact = document.querySelector("[data-close-contact]");
+    let dernierFocus = null;
 
-    </form>
-  </dialog>
+    if (!contactModal || !closeContact) {
+        return;
+    }
 
+    openContact.forEach(function (link) {
+        link.addEventListener("click", function (event) {
+            if (typeof contactModal.showModal === "function") {
+                event.preventDefault();
+                dernierFocus = link;
+                contactModal.showModal();
+            }
+        });
+    });
+
+    closeContact.addEventListener("click", function () {
+        contactModal.close();
+    });
+
+    contactModal.addEventListener("click", function (event) {
+        if (event.target === contactModal) {
+            contactModal.close();
+        }
+    });
+
+    contactModal.addEventListener("close", function () {
+        if (dernierFocus) {
+            dernierFocus.focus();
+        }
+    });
+});
+</script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/js/bootstrap.min.js"></script>
 
