@@ -483,5 +483,24 @@ a {
     font-size: 16px;
     margin-top: 30px;
 }
+/* Même apparence que le bouton Contact de la page À propos */
 
+.footer__contact-link {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 32px;
+    background: #67442f;
+    color: #f7f3f0;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
 
+.footer__contact-link:hover,
+.footer__contact-link:focus {
+    background: #f7f3f0;
+    color: #67442f;
+    box-shadow: 0 0 0 1px #67442f;
+    text-decoration: none;
+}
