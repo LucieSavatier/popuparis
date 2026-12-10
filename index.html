@@ -27,7 +27,7 @@
     </nav>
 
     <details class="menu">
-      <summary aria-label="Menu">
+      <summary aria-label="Ouvrir le menu secondaire">
         <span></span>
         <span></span>
         <span></span>
@@ -77,7 +77,6 @@
 
     
     <div id="myCarousel" class="carousel slide" data-ride="carousel">
-      <!-- Indicators -->
       <ol class="carousel-indicators">
         <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
         <li data-target="#myCarousel" data-slide-to="1"></li>
@@ -92,6 +91,7 @@
             <h3>African Fashion Mob</h3>
             <p>28 &amp; 29 novembre - Est Galerie</p>
           </div>
+          </a>
         </div>
 
         <div class="item">
@@ -101,6 +101,7 @@
             <h3>Maison Ghibli</h3>
             <p>Du 17 octobre 2026 au 3 janvier 2027 - 15 rue des halles</p>
           </div>
+            </a>
         </div>
 
         <div class="item">
@@ -110,17 +111,20 @@
             <h3>Medicube</h3>
             <p>Du 23 au 25 octobre - 7 rue bailly, 75003</p>
           </div>
+            </a>
         </div>
+        
       </div>
 
       <!-- Left and right controls -->
-      <a class="left carousel-control" href="#myCarousel" data-slide="prev">
+      <a class="left carousel-control" href="#myCarousel" data-slide="prev" aria-label="Afficher la diapositive précédente"
+>
         <span class="glyphicon glyphicon-chevron-left"></span>
-        <span class="sr-only">Previous</span>
+        <span class="sr-only">Diapositive précédente</span>
       </a>
-      <a class="right carousel-control" href="#myCarousel" data-slide="next">
+      <a class="right carousel-control" href="#myCarousel" data-slide="next"aria-label="Afficher la diapositive suivante">
         <span class="glyphicon glyphicon-chevron-right"></span>
-        <span class="sr-only">Next</span>
+        <span class="sr-only">Diapositive suivante</span>
       </a>
     </div>
   </main>
@@ -249,18 +253,10 @@ document.addEventListener("DOMContentLoaded", function () {
     // Fermer la fenêtre avec le bouton
     closeContact.addEventListener("click", function () {
         contactModal.close();
-    });
-
-    // Fermer en cliquant sur l'arrière-plan
-    contactModal.addEventListener("click", function (event) {
-        if (event.target === contactModal) {
-            contactModal.close();
         }
     });
 });
 </script>
-</body>
-</html>
-
+  
 </body>
 </html>
