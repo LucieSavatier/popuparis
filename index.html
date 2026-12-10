@@ -234,6 +234,7 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/js/bootstrap.min.js"></script>
   
 <script>
+<script>
 document.addEventListener("DOMContentLoaded", function () {
     const contactModal = document.getElementById("contact-modal");
     const openContact = document.querySelector("[data-open-contact]");
@@ -243,7 +244,6 @@ document.addEventListener("DOMContentLoaded", function () {
         return;
     }
 
-    // Ouvrir la fenêtre de contact
     openContact.addEventListener("click", function (event) {
         if (typeof contactModal.showModal === "function") {
             event.preventDefault();
@@ -251,13 +251,16 @@ document.addEventListener("DOMContentLoaded", function () {
         }
     });
 
-    // Fermer la fenêtre avec le bouton
     closeContact.addEventListener("click", function () {
         contactModal.close();
+    });
+
+    contactModal.addEventListener("click", function (event) {
+        if (event.target === contactModal) {
+            contactModal.close();
         }
     });
 });
-</script>
-  
+</script>  
 </body>
 </html>
