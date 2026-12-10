@@ -689,21 +689,33 @@ html {
 }
 
 .newsletter__bouton {
-  padding: 0 24px;
-  border: 1px solid #67442f;
-  border-radius: 30px;
-  background: #67442f;
-  color: #f7f3f0;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 15px;
-  font-style: italic;
-  cursor: pointer;
-  transition: background-color 0.2s ease, color 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 230px;
+    min-height: 52px;
+    padding: 12px 30px;
+    box-sizing: border-box;
+
+    border: 1px solid #67442f;
+    border-radius: 30px;
+    background: #67442f;
+    color: #f7f3f0;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    font-style: italic;
+    text-decoration: none;
+
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-.newsletter__bouton:hover {
-  background: #f7f3f0;
-  color: #67442f;
+.newsletter__bouton:hover,
+.newsletter__bouton:focus {
+    background: #f7f3f0;
+    color: #67442f;
+    text-decoration: none;
 }
 
 .newsletter__fermer {
