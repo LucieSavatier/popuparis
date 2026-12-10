@@ -591,7 +591,30 @@ dialog.contact-modal::backdrop {
     outline: 3px solid #67442f;
     outline-offset: 4px;
 }
-.footer-links .footer__contact-link:hover,
-.footer-links .footer__contact-link:focus {
+
+.footer-links .footer__contact-link {
+    display: block;
+    margin: 0;
+    padding: 0;
+    background: none;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    color: #67442f;
+    font-size: 16px;
+    font-weight: normal;
+    line-height: 1.55;
+    text-decoration: none;
+    opacity: 1;
+    transition: opacity 0.2s ease;
+}
+.footer-links .footer__contact-link:hover {
+    background: none;
+    box-shadow: none;
+    color: #67442f;
+    opacity: 0.55; 
+}
+.footer-links .footer__contact-link:focus:not(:focus-visible) {
+    outline: none;
     opacity: 1;
 }
