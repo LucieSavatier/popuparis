@@ -591,3 +591,7 @@ dialog.contact-modal::backdrop {
     outline: 3px solid #67442f;
     outline-offset: 4px;
 }
+.footer-links .footer__contact-link:hover,
+.footer-links .footer__contact-link:focus {
+    opacity: 1;
+}
