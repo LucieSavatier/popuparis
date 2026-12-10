@@ -78,7 +78,7 @@ summary:focus-visible {
   margin-bottom: 18px;
   padding: 16px 20px;
   background: #f7f3f0;
-  border-left: 3px solid #67442f;
+  border-left: none;
   border-radius: 3px;
 }
 
