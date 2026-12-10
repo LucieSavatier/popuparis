@@ -605,10 +605,13 @@
         <a href="a-propos.html#contact">Contactez-nous</a>
         <a href="faq.html">FAQ</a>
         <a href="mentions-legales.html">Mentions légales</a>
-
-        <a href="#" onclick="document.getElementById('newsletter').showModal(); return false;">
-          Formulaire newsletter
-        </a>
+        <a href="mailto:contact.popuparis@yopmail.com?subject=Message%20pour%20Popuparis"
+    class="footer__contact-link"
+    data-open-contact
+    aria-haspopup="dialog"
+    aria-controls="contact-modal">
+    Écrivez-nous
+</a>
 
         <a href="sources.html">Sources</a>
       </div>
@@ -647,38 +650,81 @@
 
   </footer>
 
+  <dialog
+    id="contact-modal"
+    class="contact-modal"
+    aria-labelledby="contact-modal-titre"
+    aria-describedby="contact-modal-description"
+>
+    <div class="contact-modal__contenu">
+
+        <button
+            type="button"
+            class="contact-modal__fermer"
+            data-close-contact
+            aria-label="Fermer la fenêtre de contact"
+            autofocus
+        >
+            <span aria-hidden="true">&times;</span>
+        </button>
+
+        <div class="contact-modal__texte">
+            <h2 id="contact-modal-titre" class="contact-modal__titre">
+                Écrivez-nous
+            </h2>
+
+            <p id="contact-modal-description" class="contact-modal__description">
+                Une question, une suggestion ou une demande d'information ?
+                Nous serions ravis de vous lire.
+            </p>
+        </div>
+
+        <a
+            class="contact-modal__bouton"
+            href="mailto:contact.popuparis@yopmail.com?subject=Message%20pour%20Popuparis"
+        >
+            Envoyer un e-mail
+        </a>
+
+    </div>
+</dialog>
   <script>
-    var champ = document.getElementById("recherche");
-    var entrees = document.querySelectorAll(".csl-entry");
+document.addEventListener("DOMContentLoaded", function () {
+    const contactModal = document.getElementById("contact-modal");
+    const openContact = document.querySelectorAll("[data-open-contact]");
+    const closeContact = document.querySelector("[data-close-contact]");
+    let dernierFocus = null;
 
-    function compter() {
-      document.getElementById("nb-sito").textContent =
-        document.querySelectorAll("#sito .csl-entry").length + " références";
-
-      document.getElementById("nb-biblio").textContent =
-        document.querySelectorAll("#biblio .csl-entry").length + " références";
+    if (!contactModal || !closeContact) {
+        return;
     }
 
-    champ.addEventListener("input", function () {
-      var recherche = champ.value.toLowerCase().trim();
-      var visibles = 0;
-
-      entrees.forEach(function (entree) {
-        var element = entree.closest("li");
-        var correspond = entree.textContent.toLowerCase().includes(recherche);
-
-        element.hidden = !correspond;
-
-        if (correspond) {
-          visibles++;
-        }
-      });
-
-      document.getElementById("aucun").hidden = visibles !== 0;
+    openContact.forEach(function (link) {
+        link.addEventListener("click", function (event) {
+            if (typeof contactModal.showModal === "function") {
+                event.preventDefault();
+                dernierFocus = link;
+                contactModal.showModal();
+            }
+        });
     });
 
-    compter();
-  </script>
+    closeContact.addEventListener("click", function () {
+        contactModal.close();
+    });
 
+    contactModal.addEventListener("click", function (event) {
+        if (event.target === contactModal) {
+            contactModal.close();
+        }
+    });
+
+    contactModal.addEventListener("close", function () {
+        if (dernierFocus) {
+            dernierFocus.focus();
+        }
+    });
+});
+</script>
 </body>
 </html>
