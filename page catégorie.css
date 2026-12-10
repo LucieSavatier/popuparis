@@ -393,7 +393,7 @@ display: block;
     transition: opacity 0.2s ease;
 }
 .footer-links a:hover,
-.footer-links a:focus {
+.footer-links a:focus-visible {
     color: #67442f;
     text-decoration: none;
     opacity: 0.55;
