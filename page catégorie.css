@@ -464,29 +464,6 @@ display: block;
     margin-top: 30px;
 }
 
-.footer-links .footer__contact-link {
-    display: inline-block;
-    margin: 25px 0 12px;
-    padding: 14px 32px;
-    background: #67442f;
-    color: #f7f3f0;
-    border-radius: 30px;
-    text-decoration: none;
-    font-weight: 500;
-    line-height: 1.2;
-    opacity: 1;
-    transition: all 0.3s ease;
-}
-
-.footer-links .footer__contact-link:hover,
-.footer-links .footer__contact-link:focus-visible {
-    background: #f7f3f0;
-    color: #67442f;
-    box-shadow: 0 0 0 1px #67442f;
-    text-decoration: none;
-    opacity: 1;
-}
-
 /* ===== FENÊTRE MODALE DE CONTACT ===== */
 
 dialog.contact-modal {
