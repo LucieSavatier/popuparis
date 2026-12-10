@@ -579,165 +579,145 @@ html {
   margin-bottom: 20px;
 }
 
+/* ===== FENÊTRE MODALE DE CONTACT ===== */
 
-/* ===== NEWSLETTER (fenêtre modale) ===== */
-.sr-only {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
+dialog.contact-modal {
+    width: min(92vw, 460px);
+    max-width: calc(100vw - 32px);
+    max-height: calc(100vh - 32px);
+    margin: auto;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #67442f;
+    overflow: visible;
 }
 
-.newsletter {
-  width: min(92vw, 460px);
-  padding: 0;
-  border: 0;
-  background: transparent;
-  overflow: visible;
+dialog.contact-modal::backdrop {
+    background: rgba(103, 68, 47, 0.55);
 }
 
-.newsletter::backdrop {
-  background: rgba(103, 68, 47, 0.55);
+.contact-modal__contenu {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 48px 32px 36px;
+    background: #f7f3f0;
+    color: #67442f;
+    border: 1px solid #67442f;
+    border-radius: 40px;
+    text-align: center;
 }
 
-.newsletter__form {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  gap: 26px;
-  padding: 40px 32px 32px;
-  background: #f7f3f0;
-  color: #67442f;
-  border: 1px solid #67442f;
-  border-radius: 40px;
-  box-sizing: border-box;
+.contact-modal__texte {
+    width: 100%;
 }
 
-.newsletter__form::before,
-.newsletter__form::after {
-  content: "";
-  position: absolute;
-  border-radius: 50%;
-  z-index: -1;
-  pointer-events: none;
+.contact-modal__titre {
+    margin: 0 0 18px;
+    color: #67442f;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 42px;
+    font-weight: normal;
+    line-height: 1.2;
 }
 
-.newsletter__form::before {
-  width: 150px;
-  height: 100px;
-  top: -40px;
-  right: 10px;
-  background: rgba(103, 68, 47, 0.22);
-  filter: blur(28px);
+.contact-modal__description {
+    max-width: 340px;
+    margin: 0 auto;
+    font-size: 16px;
+    line-height: 1.8;
 }
 
-.newsletter__form::after {
-  width: 110px;
-  height: 110px;
-  bottom: -40px;
-  left: -20px;
-  background: rgba(103, 68, 47, 0.15);
-  filter: blur(24px);
-}
-
-.newsletter__texte h2 {
-  margin: 0 0 12px;
-  font-family: "Pinyon Script", cursive;
-  font-size: 52px;
-  font-weight: normal;
-  line-height: 1;
-  color: #67442f;
-}
-
-.newsletter__texte p {
-  margin: 0;
-  font-family: "Montserrat", Arial, sans-serif;
-  font-size: 15px;
-  line-height: 1.6;
-  color: #67442f;
-}
-
-.newsletter__champs {
-  display: flex;
-  gap: 10px;
-}
-
-.newsletter__champs input {
-  flex: 1;
-  min-width: 0;
-  padding: 13px 20px;
-  border: 1px solid #67442f;
-  border-radius: 30px;
-  background: #ffffff;
-  color: #67442f;
-  font-family: "Montserrat", Arial, sans-serif;
-  font-size: 14px;
-  outline: none;
-  transition: box-shadow 0.2s ease;
-}
-
-.newsletter__champs input::placeholder {
-  color: rgba(103, 68, 47, 0.5);
-}
-
-.newsletter__champs input:focus {
-  box-shadow: 0 0 0 3px rgba(103, 68, 47, 0.2);
-}
-
-.newsletter__bouton {
+.contact-modal__bouton {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     min-width: 230px;
     min-height: 52px;
-    padding: 12px 30px;
     box-sizing: border-box;
-
+    padding: 12px 30px;
     border: 1px solid #67442f;
     border-radius: 30px;
     background: #67442f;
     color: #f7f3f0;
-
     font-family: Georgia, "Times New Roman", serif;
     font-size: 17px;
     font-style: italic;
+    text-align: center;
     text-decoration: none;
-
     cursor: pointer;
     transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-.newsletter__bouton:hover,
-.newsletter__bouton:focus {
+.contact-modal__bouton:hover {
     background: #f7f3f0;
     color: #67442f;
     text-decoration: none;
 }
 
-.newsletter__fermer {
-  position: absolute;
-  top: 14px;
-  right: 18px;
-  width: 34px;
-  height: 34px;
-  border: 0;
-  border-radius: 50%;
-  background: transparent;
-  color: #67442f;
-  font-size: 26px;
-  line-height: 1;
-  cursor: pointer;
-  transition: opacity 0.2s ease;
+.contact-modal__fermer {
+    position: absolute;
+    top: 14px;
+    right: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #67442f;
+    font-family: Arial, sans-serif;
+    font-size: 28px;
+    line-height: 1;
+    cursor: pointer;
 }
 
-.newsletter__fermer:hover {
-  opacity: 0.6;
+.contact-modal__fermer:hover {
+    opacity: 0.7;
 }
 
+/* Accessibilité : indication visible de la prise de focus */
+
+.contact-modal button:focus-visible,
+.contact-modal a:focus-visible,
+.footer__contact-link:focus-visible {
+    outline: 3px solid #67442f;
+    outline-offset: 4px;
+}
+
+/* Adaptation aux petits écrans */
+
+@media (max-width: 480px) {
+    .contact-modal__contenu {
+        padding: 48px 22px 30px;
+        border-radius: 28px;
+    }
+
+    .contact-modal__titre {
+        font-size: 34px;
+    }
+
+    .contact-modal__description {
+        font-size: 15px;
+    }
+
+    .contact-modal__bouton {
+        min-width: 210px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .contact-modal__bouton {
+        transition: none;
+    }
+}
 
 .faq-svg-filter {
   position: absolute;
