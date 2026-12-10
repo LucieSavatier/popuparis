@@ -139,9 +139,15 @@
         <a href="a-propos.html#contact">Contactez-nous</a>
         <a href="faq.html">FAQ</a>
         <a href="mentions-legales.html">Mentions légales</a>
-       <a href="#" onclick="document.getElementById('newsletter').showModal(); return false;">
+     <a
+    href="mailto:contact.popuparis@yopmail.com?subject=Message%20pour%20Popuparis"
+    class="footer__contact-link"
+    data-open-contact
+    aria-haspopup="dialog"
+    aria-controls="contact-modal"
+>
     Écrivez-nous
-        </a>
+</a>
         <a href="sources.html">Sources</a>
       </div>
 
@@ -173,30 +179,88 @@
     </div>
   </footer>
   
-   <dialog id="newsletter">
-    <div class="newsletter__contenu">
-        <button class="newsletter__fermer"
-                type="button"
-                onclick="document.getElementById('newsletter').close()"
-                aria-label="Fermer la fenêtre">
-            &times;
+<!-- Fenêtre modale de contact -->
+<dialog
+    id="contact-modal"
+    class="contact-modal"
+    aria-labelledby="contact-modal-titre"
+    aria-describedby="contact-modal-description"
+>
+    <div class="contact-modal__contenu">
+
+        <button
+            type="button"
+            class="contact-modal__fermer"
+            data-close-contact
+            aria-label="Fermer la fenêtre de contact"
+            autofocus
+        >
+            <span aria-hidden="true">&times;</span>
         </button>
 
-        <h2>Écrivez-nous</h2>
+        <div class="contact-modal__texte">
+            <h2
+                id="contact-modal-titre"
+                class="contact-modal__titre"
+            >
+                Écrivez-nous
+            </h2>
 
-        <p>
-            Une question, une suggestion ou une demande d'information ?
-            Nous serions ravis de vous lire.
-        </p>
+            <p
+                id="contact-modal-description"
+                class="contact-modal__description"
+            >
+                Une question, une suggestion ou une demande d'information ?
+                Nous serions ravis de vous lire.
+            </p>
+        </div>
 
-        <a class="newsletter__bouton"
-           href="mailto:contact.popuparis@yopmail.com?subject=Message%20pour%20Popuparis">
+        <a
+            class="contact-modal__bouton"
+            href="mailto:contact.popuparis@yopmail.com?subject=Message%20pour%20Popuparis"
+        >
             Envoyer un e-mail
         </a>
+
     </div>
 </dialog>
+
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/js/bootstrap.min.js"></script>
   
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const contactModal = document.getElementById("contact-modal");
+    const openContact = document.querySelector("[data-open-contact]");
+    const closeContact = document.querySelector("[data-close-contact]");
+
+    if (!contactModal || !openContact || !closeContact) {
+        return;
+    }
+
+    // Ouvrir la fenêtre de contact
+    openContact.addEventListener("click", function (event) {
+        if (typeof contactModal.showModal === "function") {
+            event.preventDefault();
+            contactModal.showModal();
+        }
+    });
+
+    // Fermer la fenêtre avec le bouton
+    closeContact.addEventListener("click", function () {
+        contactModal.close();
+    });
+
+    // Fermer en cliquant sur l'arrière-plan
+    contactModal.addEventListener("click", function (event) {
+        if (event.target === contactModal) {
+            contactModal.close();
+        }
+    });
+});
+</script>
+</body>
+</html>
+
 </body>
 </html>
