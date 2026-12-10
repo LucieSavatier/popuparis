@@ -182,6 +182,42 @@
 
     <div class="footer-bottom">© 2026 Popuparis. Tous droits réservés.</div>
   </footer>
-  
+  <dialog
+    id="contact-modal"
+    class="contact-modal"
+    aria-labelledby="contact-modal-titre"
+    aria-describedby="contact-modal-description">
+    <div class="contact-modal__contenu">
+
+        <button
+            type="button"
+            class="contact-modal__fermer"
+            data-close-contact
+            aria-label="Fermer la fenêtre de contact"
+            autofocus>
+            <span aria-hidden="true">&times;</span>
+        </button>
+        <div class="contact-modal__texte">
+            <h2
+                id="contact-modal-titre"
+                class="contact-modal__titre"
+            >
+                Écrivez-nous
+            </h2>
+            <p
+                id="contact-modal-description"
+                class="contact-modal__description">
+                Une question, une suggestion ou une demande d'information ?
+                Nous serions ravis de vous lire.
+            </p>
+        </div>
+        <a
+            class="contact-modal__bouton"
+            href="mailto:contact.popuparis@yopmail.com?subject=Message%20pour%20Popuparis">
+            Envoyer un e-mail
+        </a>
+
+    </div>
+</dialog>
 </body>
 </html>
