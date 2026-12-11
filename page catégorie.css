@@ -598,6 +598,7 @@ dialog.contact-modal::backdrop {
   .footer-logo { grid-column: 1 / -1; align-items: center; }
   .logo-symbol { width: 120px; height: 120px; }
   .footer-bottom { font-size: 14px; }
+  }
 
   @media (max-width: 600px) {
 
@@ -644,3 +645,4 @@ dialog.contact-modal::backdrop {
   .footer .social-icons { justify-content: center; margin: 14px 0 20px; }
   .identify-button { width: 100%; max-width: 268px; min-width: 0; }
   .footer-bottom { margin-top: 24px; font-size: 13px; }
+}
