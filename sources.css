@@ -45,7 +45,6 @@
 .sources .csl-entry a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .sources .csl-entry i { font-family: Georgia, "Times New Roman", serif; font-size: 1.05em; }
 
-/* ACCESSIBILITÉ */
 .lien-evitement {
   position: absolute;
   left: -9999px;
