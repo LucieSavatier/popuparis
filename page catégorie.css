@@ -575,27 +575,72 @@ dialog.contact-modal::backdrop {
     outline-offset: 4px;
 }
 
-@media (max-width: 480px) {
-    .contact-modal__contenu {
-        padding: 48px 22px 30px;
-        border-radius: 28px;
-    }
+@media (max-width: 768px) {
 
-    .contact-modal__titre {
-        font-size: 34px;
-    }
+  .entete { height: 90px; padding: 0 20px; }
+  .logo { width: 100px; }
+  .logo img { width: 100px; }
+  .navigation { gap: 20px; }
+  .navigation a { font-size: 18px; }
+  .menu { margin-left: 20px; }
+  .menu nav { right: 20px; top: 80px; }
 
-    .contact-modal__description {
-        font-size: 15px;
-    }
+   .hero-page { height: 320px; }
+  .hero-page .overlay { padding: 0 16px; box-sizing: border-box; }
+  .hero-page .overlay h1 { font-size: clamp(52px, 11vw, 72px); margin-bottom: 14px; }
+  .hero-page .overlay p { font-size: clamp(12px, 2.6vw, 16px); letter-spacing: 2px; }
 
-    .contact-modal__bouton {
-        min-width: 210px;
-    }
-}
+   .footer-main {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 32px;
+    column-gap: 30px;
+  }
+  .footer-logo { grid-column: 1 / -1; align-items: center; }
+  .logo-symbol { width: 120px; height: 120px; }
+  .footer-bottom { font-size: 14px; }
 
-@media (prefers-reduced-motion: reduce) {
-    .contact-modal__bouton {
-        transition: none;
-    }
-} 
+  @media (max-width: 600px) {
+
+  .entete {
+    height: auto;
+    flex-wrap: wrap;
+    padding: 10px 16px 6px;
+    row-gap: 4px;
+  }
+  .logo { width: 80px; }
+  .logo img { width: 80px; }
+  .menu { order: 2; margin-left: auto; position: relative; }
+  .menu nav { right: 0; top: 44px; }
+  .navigation {
+    order: 3;
+    width: 100%;
+    margin-left: 0;
+    gap: 6px;
+    justify-content: space-between;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    padding-top: 4px;
+  }
+  .navigation a { font-size: 17px; padding: 8px 6px; }
+
+  .hero-page { height: 260px; }
+  .hero-page .overlay h1 { font-size: clamp(44px, 13vw, 58px); margin-bottom: 10px; }
+  .hero-page .overlay p { font-size: 12px; letter-spacing: 1px; }
+
+     .cards { grid-template-columns: 1fr; gap: 24px; padding: 28px 16px; }
+  .card { border-radius: 30px; }
+  .card__content { padding: 18px; gap: 20px; }
+  .card__image { border-radius: 28px 28px 40px 40px; }
+  .card__title { font-size: 22px; }
+  .card__date { font-size: 14px; }
+  .card__infos { font-size: 14px; }
+
+     .footer { padding: 40px 6% 20px; }
+  .footer-main { grid-template-columns: 1fr; row-gap: 28px; text-align: center; }
+  .footer-logo { align-items: center; }
+  .logo-symbol { width: 100px; height: 100px; }
+  .footer-column h3 { font-size: 16px; }
+  .footer-links { align-items: center; }
+  .footer-links a { font-size: 15px; padding: 3px 0; }
+  .footer .social-icons { justify-content: center; margin: 14px 0 20px; }
+  .identify-button { width: 100%; max-width: 268px; min-width: 0; }
+  .footer-bottom { margin-top: 24px; font-size: 13px; }
