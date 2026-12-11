@@ -1013,3 +1013,17 @@ details.faq-item:hover {
   outline: 2px solid #67442f;
   outline-offset: 4px;
 }
+
+@media (max-width: 600px) {
+ .faq-section { padding: 40px 16px; }
+  .faq-heading { margin-bottom: 36px; }
+  .faq-heading h2 { font-size: 40px; }
+  .faq-intro { font-size: 13px; }
+  details.faq-item,
+  details.faq-item summary.faq-question { min-height: 100px; }
+  details.faq-item summary.faq-question { padding: 20px 18px; font-size: 17px; gap: 14px; }
+  .faq-plus { width: 32px; height: 32px; font-size: 22px; }
+  .faq-answer { margin: 0 18px 22px; padding-top: 16px; }
+  .faq-answer p { font-size: 13px; line-height: 1.8; }
+  details.faq-item:hover { transform: none; }
+  }
