@@ -237,7 +237,6 @@
 
 @media (max-width: 768px) {
 
-  /* ----- En-tête ----- */
   .entete { height: 90px; padding: 0 20px; }
   .logo { width: 100px; }
   .logo img { width: 100px; }
@@ -260,10 +259,10 @@
   }
   .footer-logo { grid-column: 1 / -1; align-items: center; }
   .logo-symbol { width: 120px; height: 120px; }
+  }
 
 @media (max-width: 600px) {
 
-  /* ----- En-tête : logo + burger sur la 1re ligne, menu principal sur la 2e ----- */
   .entete {
     height: auto;
     flex-wrap: wrap;
@@ -304,3 +303,4 @@
   .footer .social-icons { justify-content: center; margin: 14px 0 20px; }
   .identify-button { width: 100%; max-width: 268px; min-width: 0; }
   .footer-bottom { margin-top: 24px; font-size: 13px; }
+}
