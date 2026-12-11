@@ -50,7 +50,6 @@
   </section>
 
   <main>
-      <article>
     <section class="about" id="qui-sommes-nous">
       <h2>Qui sommes-nous ?</h2>
       <p class="about__lead">
@@ -67,7 +66,7 @@
       <p>
         Alors on a décidé de créer Popuparis. Vous y trouvez les boutiques éphémères du moment,
         avec les dates, les adresses et les infos pratiques. Tout est classé par univers
-        pour trouver vite ce qui vous fait envie. 
+        pour trouver vite ce qui vous fait envie.
       </p>
       <p>
         Notre but est simple. Que vous soyez fan de mode, de beauté ou d'art,
@@ -75,7 +74,7 @@
       </p>
       <p>
         Parce que "comment tu as trouvé ça ?" est notre compliment préféré. À bientôt dans les rues de Paris !
-        
+
         Équipe PopupParis
       </p>
     </section>
@@ -89,7 +88,7 @@
           </div>
           <div class="team-card__bottom">
             <div class="team-card__content">
-              <span class="team-card__name">Alicia</span>
+              <h3 class="team-card__name">Alicia</h3>
             </div>
           </div>
         </article>
@@ -99,42 +98,41 @@
           </div>
           <div class="team-card__bottom">
             <div class="team-card__content">
-              <span class="team-card__name">Soufiana</span>
+              <h3 class="team-card__name">Soufiana</h3>
             </div>
           </div>
         </article>
         <article class="team-card">
           <div class="team-card__pic">
-           <img src="photo-team/lucie.jpeg" alt="Lucie">
+            <img src="photo-team/lucie.jpeg" alt="Lucie">
           </div>
           <div class="team-card__bottom">
             <div class="team-card__content">
-              <span class="team-card__name">Lucie</span>
+              <h3 class="team-card__name">Lucie</h3>
             </div>
           </div>
         </article>
       </div>
     </section>
-<section class="contact" id="contact">
-  <h2>Contactez-nous</h2>
 
-  <p class="contact__intro">
-    Une question, une suggestion, un pop-up à nous signaler ?
-  </p>
+    <section class="contact" id="contact">
+      <h2>Contactez-nous</h2>
 
-  <p>
-    Cliquez sur le lien ci-dessous : votre messagerie s'ouvrira et il ne vous reste plus qu'à les compléter et à envoyer.
-  </p>
+      <p class="contact__intro">
+        Une question, une suggestion, un pop-up à nous signaler ?
+      </p>
 
-  <p>
-    <a class="contact__bouton"
-       href="mailto:contact.popuparis@yopmail.com?subject=Question%20sur%20Popuparis&body=Bonjour%20l'%C3%A9quipe%20Popuparis%2C%0A%0AJe%20vous%20%C3%A9cris%20au%20sujet%20de%20...">
-      contact.popuparis@yopmail.com
-    </a>
-  </p>
-</section>
-      
-      </article>
+      <p>
+        Cliquez sur le lien ci-dessous : votre messagerie s'ouvrira et il ne vous reste plus qu'à les compléter et à envoyer.
+      </p>
+
+      <p>
+        <a class="contact__bouton"
+           href="mailto:contact.popuparis@yopmail.com?subject=Question%20sur%20Popuparis&body=Bonjour%20l'%C3%A9quipe%20Popuparis%2C%0A%0AJe%20vous%20%C3%A9cris%20au%20sujet%20de%20...">
+          contact.popuparis@yopmail.com
+        </a>
+      </p>
+    </section>
   </main>
 
   <footer class="footer">
@@ -148,32 +146,32 @@
         <a href="a-propos.html">À propos</a>
         <a href="faq.html">FAQ</a>
         <a href="mentions-legales.html">Mentions légales</a>
-       <a href="mailto:contact.popuparis@yopmail.com?subject=Message%20pour%20Popuparis"
-    class="footer__contact-link"
-    data-open-contact
-    aria-haspopup="dialog"
-    aria-controls="contact-modal">
-    Écrivez-nous
-</a>
+        <a href="mailto:contact.popuparis@yopmail.com?subject=Message%20pour%20Popuparis"
+           class="footer__contact-link"
+           data-open-contact
+           aria-haspopup="dialog"
+           aria-controls="contact-modal">
+          Écrivez-nous
+        </a>
         <a href="sources.html">Sources</a>
       </div>
-      
-     <div class="footer-column footer-social">
+
+      <div class="footer-column footer-social">
         <h3>RESTEZ CONNECTÉ(E)</h3>
         <div class="social-icons">
-        <a href="#" aria-label="Instagram">
-          <img src="logo-reseaux-sociaux/logo-instagram.png" alt="Instagram">
-        </a>
+          <a href="#" aria-label="Instagram">
+            <img src="logo-reseaux-sociaux/logo-instagram.png" alt="Instagram">
+          </a>
 
-        <a href="#" aria-label="Facebook">
-          <img src="logo-reseaux-sociaux/logo-facebook.png" alt="Facebook">
-        </a>
+          <a href="#" aria-label="Facebook">
+            <img src="logo-reseaux-sociaux/logo-facebook.png" alt="Facebook">
+          </a>
 
-        <a href="#" aria-label="YouTube">
-          <img src="logo-reseaux-sociaux/logo-youtube.png" alt="YouTube">
-        </a>
-      </div>
-       
+          <a href="#" aria-label="YouTube">
+            <img src="logo-reseaux-sociaux/logo-youtube.png" alt="YouTube">
+          </a>
+        </div>
+
         <a href="#" class="identify-button">
           Identifiez-nous sur vos photos !
         </a>
@@ -182,6 +180,8 @@
 
     <div class="footer-bottom">© 2026 Popuparis. Tous droits réservés.</div>
   </footer>
+
+  <!-- Fenêtre modale de contact -->
   <dialog
     id="contact-modal"
     class="contact-modal"
@@ -189,109 +189,71 @@
     aria-describedby="contact-modal-description">
     <div class="contact-modal__contenu">
 
-        <button
-            type="button"
-            class="contact-modal__fermer"
-            data-close-contact
-            aria-label="Fermer la fenêtre de contact"
-            autofocus>
-            <span aria-hidden="true">&times;</span>
-        </button>
-        <div class="contact-modal__texte">
-            <h2
-                id="contact-modal-titre"
-                class="contact-modal__titre"
-            >
-                Écrivez-nous
-            </h2>
-            <p
-                id="contact-modal-description"
-                class="contact-modal__description">
-                Une question, une suggestion ou une demande d'information ?
-                Nous serions ravis de vous lire.
-            </p>
-        </div>
-        <a
-            class="contact-modal__bouton"
-            href="mailto:contact.popuparis@yopmail.com?subject=Message%20pour%20Popuparis">
-            Envoyer un e-mail
-        </a>
+      <button
+        type="button"
+        class="contact-modal__fermer"
+        data-close-contact
+        aria-label="Fermer la fenêtre de contact"
+        autofocus>
+        <span aria-hidden="true">&times;</span>
+      </button>
+
+      <div class="contact-modal__texte">
+        <h2 id="contact-modal-titre" class="contact-modal__titre">
+          Écrivez-nous
+        </h2>
+        <p id="contact-modal-description" class="contact-modal__description">
+          Une question, une suggestion ou une demande d'information ?
+          Nous serions ravis de vous lire.
+        </p>
+      </div>
+
+      <a
+        class="contact-modal__bouton"
+        href="mailto:contact.popuparis@yopmail.com?subject=Message%20pour%20Popuparis">
+        Envoyer un e-mail
+      </a>
 
     </div>
-</dialog>
-  <!-- Fenêtre modale de contact -->
-<dialog
-    id="contact-modal"
-    class="contact-modal"
-    aria-labelledby="contact-modal-titre"
-    aria-describedby="contact-modal-description"
->
-    <div class="contact-modal__contenu">
+  </dialog>
 
-        <button
-            type="button"
-            class="contact-modal__fermer"
-            data-close-contact
-            aria-label="Fermer la fenêtre de contact"
-            autofocus
-        >
-            <span aria-hidden="true">&times;</span>
-        </button>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const contactModal = document.getElementById("contact-modal");
+      const openContact = document.querySelectorAll("[data-open-contact]");
+      const closeContact = document.querySelector("[data-close-contact]");
+      let dernierFocus = null;
 
-        <div class="contact-modal__texte">
-            <h2
-                id="contact-modal-titre"
-                class="contact-modal__titre"
-            >
-                Écrivez-nous
-            </h2>
-
-            <p
-                id="contact-modal-description"
-                class="contact-modal__description"
-            >
-                Une question, une suggestion ou une demande d'information ?
-                Nous serions ravis de vous lire.
-            </p>
-        </div>
-
-        <a
-            class="contact-modal__bouton"
-            href="mailto:contact.popuparis@yopmail.com?subject=Message%20pour%20Popuparis"
-        >
-            Envoyer un e-mail
-        </a>
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-    const contactModal = document.getElementById("contact-modal");
-    const openContact = document.querySelectorAll("[data-open-contact]");
-    const closeContact = document.querySelector("[data-close-contact]");
-
-    if (!contactModal || !closeContact) {
+      if (!contactModal || !closeContact) {
         return;
-    }
+      }
 
-    openContact.forEach(function (link) {
+      openContact.forEach(function (link) {
         link.addEventListener("click", function (event) {
-            if (typeof contactModal.showModal === "function") {
-                event.preventDefault();
-                contactModal.showModal();
-            }
+          if (typeof contactModal.showModal === "function") {
+            event.preventDefault();
+            dernierFocus = link;
+            contactModal.showModal();
+          }
         });
-    });
+      });
 
-    closeContact.addEventListener("click", function () {
+      closeContact.addEventListener("click", function () {
         contactModal.close();
-    });
+      });
 
-    contactModal.addEventListener("click", function (event) {
+      contactModal.addEventListener("click", function (event) {
         if (event.target === contactModal) {
-            contactModal.close();
+          contactModal.close();
         }
+      });
+
+      contactModal.addEventListener("close", function () {
+        if (dernierFocus) {
+          dernierFocus.focus();
+        }
+      });
     });
-});
-</script>
-    </div>
-</dialog>
+  </script>
 </body>
 </html>
