@@ -54,7 +54,6 @@ html {
   margin-bottom: 30px !important;
 }
 
-/* ----- Équipe ----- */
 .equipe {
   padding: 40px 5% 70px;
   text-align: center;
@@ -67,15 +66,6 @@ html {
   justify-content: center;
   gap: 45px;
   margin-top: 40px;
-}
-
-.team-card__name {
-  display: block;
-  font-family: "Pinyon Script", cursive;
-  font-size: 1.8rem;
-  line-height: 1;
-  color: #f7f3f0;
-  transition: font-size 0.5s ease 0.2s;
 }
 
 .team-card__pic {
@@ -141,7 +131,6 @@ html {
   color: #f7f3f0;
 }
 
-/* ----- Au survol ----- */
 .team-card:hover {
   border-top-left-radius: 55px;
 }
@@ -177,7 +166,6 @@ html {
   transition: all 0.5s ease-in-out 0.5s;
 }
 
-/* ----- Contact (lien mailto) ----- */
 .contact {
   max-width: 820px;
   margin: 0 auto;
@@ -306,6 +294,6 @@ a.contact__bouton:hover {
 }
 .team-card__name {
   font-size: inherit;
-  font-weight: inherit;
+  font-weight: 1;
   margin: 0;
 }
