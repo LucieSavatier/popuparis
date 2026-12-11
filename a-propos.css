@@ -297,3 +297,7 @@ a.contact__bouton:hover {
   font-weight: 1;
   margin: 0;
 }
+.hero-page__figure {
+  margin: 0;
+  height: 100%;
+}
