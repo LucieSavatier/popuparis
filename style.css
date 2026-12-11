@@ -426,9 +426,10 @@ a {
 
 .footer { padding: 50px 6% 24px; min-height: auto; }
   .footer-main { column-gap: 40px; }
-
+}
+  
 @media (max-width: 600px) {
-
+ .entete {
     height: auto;
     flex-wrap: wrap;
     padding: 10px 16px 6px;
@@ -482,6 +483,7 @@ a {
   .footer .social-icons { justify-content: center; margin: 14px 0 20px; }
   .identify-button { width: 100%; max-width: 268px; min-width: 0; }
   .footer-bottom { margin-top: 24px; font-size: 13px; }
+    }
 
 /* ===== PAGE À PROPOS ===== */
 html {
